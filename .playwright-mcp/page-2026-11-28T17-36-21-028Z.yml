@@ -1,0 +1,134 @@
+- generic [ref=e3]:
+  - generic [ref=e6]:
+    - generic [ref=e7]:
+      - generic [ref=e8]:
+        - generic [ref=e15]: Studio Admin
+        - button "Search" [ref=e16]
+        - button "Collapse sidebar" [ref=e17]
+      - button "Quick Create" [ref=e18]
+    - generic [ref=e19]:
+      - generic [ref=e20]:
+        - generic [ref=e21]: Dashboards
+        - list [ref=e23]:
+          - listitem [ref=e24]:
+            - link "Default" [ref=e25] [cursor=pointer]:
+              - /url: /dashboard/default
+          - listitem [ref=e32]:
+            - link "CRM" [ref=e33] [cursor=pointer]:
+              - /url: /dashboard/crm
+          - listitem [ref=e37]:
+            - link "Finance" [ref=e38] [cursor=pointer]:
+              - /url: /dashboard/finance
+      - generic [ref=e43]:
+        - generic [ref=e44]: Analytics
+        - list [ref=e46]:
+          - listitem [ref=e47]:
+            - link "Analytics" [ref=e48] [cursor=pointer]:
+              - /url: /dashboard/analytics
+          - listitem [ref=e53]:
+            - link "Productivity" [ref=e54] [cursor=pointer]:
+              - /url: /dashboard/productivity
+          - listitem [ref=e59]:
+            - link "E-commerce" [ref=e60] [cursor=pointer]:
+              - /url: /dashboard/ecommerce
+          - listitem [ref=e65]:
+            - link "Academy" [ref=e66] [cursor=pointer]:
+              - /url: /dashboard/academy
+          - listitem [ref=e71]:
+            - link "Logistics" [ref=e72] [cursor=pointer]:
+              - /url: /dashboard/logistics
+          - listitem [ref=e79]:
+            - link "Infrastructure" [ref=e80] [cursor=pointer]:
+              - /url: /dashboard/infrastructure
+          - listitem [ref=e85]:
+            - link "File Manager" [ref=e86] [cursor=pointer]:
+              - /url: /dashboard/file-manager
+          - listitem [ref=e90]:
+            - link "Patient Monitoring" [ref=e91] [cursor=pointer]:
+              - /url: /dashboard/patient-monitoring
+          - listitem [ref=e96]:
+            - link "Crypto" [ref=e97] [cursor=pointer]:
+              - /url: /dashboard/crypto
+            - generic: New
+          - listitem [ref=e101]:
+            - link "HR" [ref=e102] [cursor=pointer]:
+              - /url: /dashboard/hr
+            - generic: New
+      - generic [ref=e108]:
+        - generic [ref=e109]: Pages
+        - list [ref=e111]:
+          - listitem [ref=e112]:
+            - link "Products" [ref=e113] [cursor=pointer]:
+              - /url: /dashboard/products
+            - generic: New
+          - listitem [ref=e119]:
+            - link "Email" [ref=e120] [cursor=pointer]:
+              - /url: /dashboard/mail
+          - listitem [ref=e125]:
+            - link "Chat" [ref=e126] [cursor=pointer]:
+              - /url: /dashboard/chat
+          - listitem [ref=e130]:
+            - link "Calendar" [ref=e131] [cursor=pointer]:
+              - /url: /dashboard/calendar
+          - listitem [ref=e135]:
+            - link "Kanban" [ref=e136] [cursor=pointer]:
+              - /url: /dashboard/kanban
+            - generic: Updated
+          - listitem [ref=e139]:
+            - link "Tasks" [ref=e140] [cursor=pointer]:
+              - /url: /dashboard/tasks
+          - listitem [ref=e145]:
+            - link "Invoice" [ref=e146] [cursor=pointer]:
+              - /url: /dashboard/invoice
+          - listitem [ref=e150]:
+            - link "Profile" [ref=e151] [cursor=pointer]:
+              - /url: /dashboard/profile
+          - listitem [ref=e156]:
+            - link "Users" [ref=e157] [cursor=pointer]:
+              - /url: /dashboard/users
+          - listitem [ref=e164]:
+            - link "Roles" [ref=e165] [cursor=pointer]:
+              - /url: /dashboard/roles
+          - listitem [ref=e170]:
+            - button "Authentication" [ref=e172]
+      - generic [ref=e185]:
+        - generic [ref=e186]: Legacy
+        - list [ref=e188]:
+          - listitem [ref=e189]:
+            - button "Dashboards" [ref=e191]
+      - generic [ref=e195]:
+        - generic [ref=e196]: Misc
+        - list [ref=e198]:
+          - listitem [ref=e199]:
+            - button "Others" [ref=e200]
+            - generic: Soon
+    - generic [ref=e206]:
+      - generic [ref=e207]:
+        - paragraph [ref=e208]: Have something in mind?
+        - paragraph [ref=e209]:
+          - text: Suggest a feature or discuss custom work with me on
+          - link "X" [ref=e210] [cursor=pointer]:
+            - /url: https://x.com
+          - text: or by
+          - link "email" [ref=e211] [cursor=pointer]:
+            - /url: mailto:aaa@gmail.com
+          - text: .
+      - generic [ref=e212]:
+        - generic [ref=e213]: MT
+        - generic [ref=e215]:
+          - paragraph [ref=e216]: Mai Tuyến
+          - paragraph [ref=e217]: aaa@gmail.com
+        - button "Open account menu" [ref=e218]
+  - main [ref=e219]:
+    - generic [ref=e220]:
+      - generic [ref=e221]:
+        - textbox "Search" [ref=e222]
+        - generic:
+          - generic: ⌘
+          - generic: K
+      - generic [ref=e223]:
+        - button "Switch to light mode" [ref=e224]
+        - button "Notifications" [ref=e225]
+        - button "Settings" [ref=e226]
+        - button "Account" [ref=e227]:
+          - generic [ref=e228]: MT
