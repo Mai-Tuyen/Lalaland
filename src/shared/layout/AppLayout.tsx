@@ -12,15 +12,15 @@ const sidebarStyle = {
 export default function AppLayout() {
   return (
     <TooltipProvider>
-      <SidebarProvider style={sidebarStyle} className='bg-background text-left text-foreground'>
+      {/* <SidebarProvider style={sidebarStyle} className='bg-background text-left text-foreground'>
         <Sidebar />
         <SidebarInset className='h-svh min-h-0 overflow-hidden bg-background'>
-          <Header />
+          <Header /> */}
           <main className='min-h-0 flex-1 overflow-auto px-4'>
             <Outlet />
           </main>
-        </SidebarInset>
-      </SidebarProvider>
+        {/* </SidebarInset> */}
+      {/* </SidebarProvider> */}
     </TooltipProvider>
   )
 }
